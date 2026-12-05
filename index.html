@@ -1,582 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ahmed Aldulaimi | Engineer, AI Builder & YouOOO Founder</title>
-  <meta
-    name="description"
-    content="Ahmed Aldulaimi is a memory validation engineer, electrical engineer, cloud builder, and founder of the YouOOO network: Quran reader, games, Islamic learning, stories, resume tools, and AI products."
-  />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://ahmed.youooo.com/" />
-  <meta property="og:title" content="Ahmed Aldulaimi | Engineer, AI Builder & YouOOO Founder" />
-  <meta
-    property="og:description"
-    content="Portfolio of Ahmed Aldulaimi: hardware validation, cloud systems, AI products, and the live YouOOO network."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://ahmed.youooo.com/" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Aldulaimi — Server Hardware Qualification &amp; Validation Engineer</title>
+  <meta name="description" content="Ahmed Aldulaimi: server hardware qualification and post-silicon validation engineer (LTIMindtree, ex-AMD). x86 platforms, DDR5, BIOS/UEFI, Python automation, cloud and AI. Builder of the YouOOO network.">
+  <link rel="canonical" href="https://ahmed.youooo.com/">
+  <meta name="theme-color" content="#05060d">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ahmed Aldulaimi — Server Hardware Qualification &amp; Validation Engineer">
+  <meta property="og:description" content="x86 platform validation, DDR5 &amp; BIOS/UEFI, Python automation, cloud and AI. Builder of YouOOO.">
+  <meta property="og:url" content="https://ahmed.youooo.com/">
+  <meta property="og:image" content="https://ahmed.youooo.com/img/quran.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css?v=1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahmed Aldulaimi","jobTitle":"Specialist – System Management","worksFor":{"@type":"Organization","name":"LTIMindtree"},"url":"https://ahmed.youooo.com/","sameAs":["https://www.linkedin.com/in/ahmedaldulaimi/","https://youooo.com/"],"alumniOf":["Arizona State University","The University of Texas at Austin","University of Technology, Iraq"]}</script>
 </head>
 <body>
-  <!-- Background -->
-  <div class="bg-orb orb-1"></div>
-  <div class="bg-orb orb-2"></div>
-  <div class="bg-grid"></div>
-
-  <!-- Header -->
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a href="#home" class="logo">Ahmed<span>.</span></a>
-
-      <nav class="nav" id="navMenu">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#network" class="nav-link">YouOOO</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <a
-          class="btn btn-outline desktop-only"
-          href="https://www.linkedin.com/in/ahmedaldulaimi"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn
-        </a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-          <span></span>
-          <span></span>
-        </button>
+<canvas id="net" aria-hidden="true"></canvas><div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div><div class="grid-floor" aria-hidden="true"></div><div class="cursor-glow" aria-hidden="true"></div>
+<header class="nav">
+  <a class="brand" href="#top"><span class="avatar" style="width:34px;height:34px;border-radius:10px;font-size:1rem;box-shadow:none">A</span><span>Ahmed <b>Aldulaimi</b></span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+    <a class="btn sm prime keep" href="Ahmed-Aldulaimi-Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Résumé</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-me">
+      <div>
+        <span class="pill reveal"><i></i>Hardware validation · Automation · Cloud &amp; AI</span>
+        <h1 class="reveal" data-delay="80">Ahmed <span class="grad">Aldulaimi</span></h1>
+        <p class="role reveal" data-delay="140">Server Hardware Qualification &amp; Post-Silicon Validation Engineer</p>
+        <p class="lead reveal" data-delay="200">12+ years in engineering. I validate enterprise x86 platforms and build the automation around them: <span class="typed" data-words='["DDR5 &amp; memory qualification.","BIOS / UEFI bring-up.","Python lab automation.","cloud &amp; AI tools."]'></span></p>
+        <div class="meta reveal" data-delay="240"><span>📍 Texas, USA</span><span>🇺🇸 U.S. Citizen</span><span>🎓 M.S. IT · ASU (in progress)</span><span>☁️ AWS Solutions Architect</span></div>
+        <div class="hero-cta reveal" data-delay="300">
+          <a class="btn prime" href="https://www.linkedin.com/in/ahmedaldulaimi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> Connect on LinkedIn</a>
+          <a class="btn" href="Ahmed-Aldulaimi-Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Download résumé</a>
+        </div>
       </div>
+      <aside class="id-card reveal" data-delay="200">
+        <div class="id-top"><div class="avatar" aria-hidden="true">AA</div><div><b>Ahmed Aldulaimi</b><span>Validation · Automation · Cloud</span></div></div>
+        <div class="now"><small>Currently</small><b>Specialist – System Management</b><p>LTIMindtree · leading server hardware qualification for Microsoft</p></div>
+        <div class="now" style="margin-top:10px"><small style="color:var(--c2)">Previously</small><b>Validation Engineer · AMD</b><p>Post-silicon validation of enterprise x86 platforms</p></div>
+        <div class="id-links"><a class="btn sm" href="mailto:aldulaimi_ahmed@yahoo.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> aldulaimi_ahmed@yahoo.com</a></div>
+      </aside>
     </div>
-  </header>
-
-  <!-- Hero -->
-  <section id="home" class="hero section">
-    <div class="container hero-grid">
-      <div class="hero-copy reveal">
-        <div class="eyebrow">
-          <span class="live-dot"></span>
-          Memory Validation Engineer • YouOOO Product Builder • Austin, Texas
-        </div>
-
-        <h1 class="hero-title">
-          Ahmed Aldulaimi
-        </h1>
-
-        <h2 class="hero-subtitle">
-          <span id="typingText"></span><span class="cursor">|</span>
-        </h2>
-
-        <p class="hero-text">
-          I work at the intersection of hardware validation, electrical engineering,
-          cloud systems, AI products, and real-world technical execution. I build and ship
-          live web products under the <strong>YouOOO</strong> network, including Quran learning,
-          games, Islamic education, stories, resume tools, and AI-powered utilities.
-          I am also an <strong>incoming Master of Science in Information Technology student at Arizona State University, starting Fall 2026</strong>.
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#network" class="btn btn-primary">Explore YouOOO Network</a>
-          <a href="#contact" class="btn btn-secondary">Let’s Connect</a>
-          <a href="https://resume.youooo.com" class="btn btn-outline" target="_blank" rel="noopener">Resume Site</a>
-        </div>
-
-        <div class="hero-tags">
-          <span>AMD Validation</span>
-          <span>Electrical Engineering</span>
-          <span>AWS & Cloud</span>
-          <span>AI Products</span>
-          <span>Kubernetes</span>
-          <span>YouOOO Network</span>
-        </div>
-      </div>
-
-      <div class="hero-card reveal reveal-delay-1">
-        <div class="profile-badge">AA</div>
-
-        <div class="mini-panel">
-          <span class="panel-label">Current Focus</span>
-          <p>
-            Platform and memory validation, automation, cloud systems,
-            and building real products across education, games, AI, and personal productivity.
-          </p>
-        </div>
-
-        <div class="mini-panel">
-          <span class="panel-label">Flagship Product</span>
-          <p>
-            <strong>YouOOO Network</strong> — a group of live web products for Quran study,
-            games, comics, salah learning, resume tools, and AI-enabled utilities.
-          </p>
-        </div>
-
-        <div class="mini-panel">
-          <span class="panel-label">Education Path</span>
-          <p>
-            B.S. in Electrical & Electronic Engineering, UT Austin cloud program,
-            and incoming ASU Master’s in IT.
-          </p>
-        </div>
-
-        <div class="mini-panel">
-          <span class="panel-label">Languages</span>
-          <p>English • Arabic</p>
-        </div>
-      </div>
+    <div class="stats reveal" data-delay="360">
+      <div class="stat"><b data-count="12" data-suffix="+">12+</b><span>years in engineering</span></div>
+      <div class="stat"><b data-count="10" data-suffix="+">10+</b><span>engineers served by my lab tools</span></div>
+      <div class="stat"><b data-count="4">4</b><span>live web products</span></div>
+      <div class="stat"><b data-count="4">4</b><span>cloud &amp; Linux certifications</span></div>
     </div>
+  </section>
 
-    <div class="container stats-grid reveal reveal-delay-2">
-      <div class="stat-card">
-        <div class="stat-number" data-target="8">0</div>
-        <div class="stat-label">Live YouOOO Web Products</div>
+  <section id="experience" class="wrap">
+    <div class="kicker reveal">experience</div>
+    <h2 class="reveal">From silicon bring-up to fleet qualification.</h2>
+    <p class="sub reveal">Hardware validation at scale, backed by software I build myself.</p>
+    <div class="timeline">
+<article class="job reveal current" data-delay="0">
+      <div class="job-head"><h3>Specialist – System Management<span class="badge-now">NOW</span></h3><span class="when">Dec 2026 – Present</span></div>
+      <div class="co">LTIMindtree · Microsoft client · <span style="color:var(--muted);font-weight:500">Houston, TX</span></div>
+      <ul><li>Lead enterprise server hardware qualification and system-level validation for Microsoft infrastructure.</li><li>Qualify DDR4/DDR5 DIMMs, SSDs, HDDs and NVMe, SATA and PCIe components through manual and automated performance, memory stress, IQ and system stability testing.</li><li>Debug and root-cause hardware, firmware and software failures on Windows and Linux; create, investigate and close defects in Azure DevOps.</li><li>Develop and maintain Python and PowerShell automation for qualification test execution and reporting.</li><li>Coordinate onsite and offshore engineering teams, manage shift handoffs and report test status under SOP-driven qualification methodology.</li></ul>
+    </article>
+<article class="job reveal" data-delay="60">
+      <div class="job-head"><h3>Validation Engineer</h3><span class="when">Sep 2025 – Nov 2026</span></div>
+      <div class="co">AMD · <span style="color:var(--muted);font-weight:500">Austin, TX</span></div>
+      <ul><li>Led post-silicon system-level validation of enterprise x86 platforms covering power delivery, DDR memory subsystems, and board-level electrical integrity on pre-production silicon.</li><li>Executed silicon bring-up including BIOS/UEFI validation, power-on sequencing verification and early-boot failure isolation, reducing time-to-first-boot on new platform drops.</li><li>Root-caused system stability failures (boot hangs, memory training errors, intermittent faults) using register-level debug, UART traces and electrical analysis tools.</li><li>Ran stress, thermal and long-duration reliability campaigns to qualify platform readiness for program milestone reviews.</li><li>Served as the cross-functional interface between hardware, firmware, BIOS and design teams; authored validation documentation, test procedures and failure reports used to gate silicon readiness.</li></ul><p class="sub-h">Validation tooling &amp; automation · self-initiated, in production use</p><ul><li>Architected a Flask-based lab-management web platform on Windows Server 2022, used daily for test-system grid management, DIMM inventory, test-management API integration and real-time monitoring, with a self-healing watchdog for 24/7 uptime.</li><li>Built a Python log-tailing service that reserves and releases shared test slots in real time, removing manual coordination for 10+ engineers.</li><li>Developed a desktop tool (Python/CustomTkinter) for test-controller management over SSH: firmware deployment, SFTP log retrieval and live UART streaming.</li><li>Embedded an LLM-powered assistant into the platform for natural-language test request creation and tracking.</li></ul>
+    </article>
+<article class="job reveal" data-delay="120">
+      <div class="job-head"><h3>Electrical Engineer / Scrum Master</h3><span class="when">May 2024 – Sep 2025</span></div>
+      <div class="co">Navistar · <span style="color:var(--muted);font-weight:500">San Antonio, TX</span></div>
+      <ul><li>Electrical Responsible Engineer for vehicle power-distribution subsystems: design validation, testing and cross-functional issue resolution.</li><li>Coordinated electrical activities across engineering teams, suppliers and test facilities; led material planning for power-distribution hardware and control modules.</li></ul>
+    </article>
+<article class="job reveal" data-delay="180">
+      <div class="job-head"><h3>Technical Lead / Automotive Specialist</h3><span class="when">2017 – 2024</span></div>
+      <div class="co">Austin Subaru · Covert Ford · Tesla · <span style="color:var(--muted);font-weight:500">Austin, TX</span></div>
+      <ul><li>Hands-on technical troubleshooting, diagnostic automation and systems integration, while completing U.S. EE credential evaluation.</li></ul>
+    </article>
+<article class="job reveal" data-delay="180">
+      <div class="job-head"><h3>Electrical Site Engineer</h3><span class="when">2011 – 2017</span></div>
+      <div class="co">Dubai Contracting Company LLC · <span style="color:var(--muted);font-weight:500">Iraq</span></div>
+      <ul><li>Led LV/MV electrical design, commissioning and site engineering for large industrial and commercial projects (AutoCAD; NEC/IEC/IEEE compliance).</li></ul>
+    </article>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap">
+    <div class="kicker reveal">core competencies</div>
+    <h2 class="reveal">What I work with.</h2>
+    <p class="sub reveal">Deep hardware debugging, with the automation skills to make it repeatable.</p>
+    <div class="skills"><div class="skill reveal" data-delay="0"><h3><i>⚙️</i>Post-silicon validation</h3><div class="chips2"><span>x86 / EPYC system validation</span><span>Silicon bring-up</span><span>Power-on sequencing</span><span>BIOS / UEFI bring-up</span><span>DDR memory & training debug</span><span>Power delivery</span><span>Thermal & stress testing</span><span>Root-cause analysis</span></div></div><div class="skill reveal" data-delay="70"><h3><i>🔬</i>Debug & analysis</h3><div class="chips2"><span>Register-level debug</span><span>MMIO analysis</span><span>UART traces</span><span>BIOS log analysis</span><span>Electrical fault isolation</span><span>Lab instrumentation</span><span>PCIe · NVMe · SATA · USB</span></div></div><div class="skill reveal" data-delay="140"><h3><i>🐍</i>Automation & tooling</h3><div class="chips2"><span>Python</span><span>Flask & REST APIs</span><span>Paramiko / SSH</span><span>SQLite</span><span>Real-time SSE dashboards</span><span>PowerShell</span><span>Azure DevOps</span><span>Git</span><span>Bash · Linux</span></div></div><div class="skill reveal" data-delay="210"><h3><i>☁️</i>Cloud, AI & teamwork</h3><div class="chips2"><span>AWS Solutions Architect</span><span>LLM-powered tools</span><span>Static web apps</span><span>Validation planning</span><span>Test procedures</span><span>Cross-team coordination (HW · FW · BIOS)</span><span>Scrum</span></div></div></div>
+  </section>
+
+  <section id="projects" class="wrap">
+    <div class="kicker reveal">side projects</div>
+    <h2 class="reveal">I also build for the web.</h2>
+    <p class="sub reveal">In my free time I design, build and run <a href="https://youooo.com/" target="_blank" rel="noopener" style="color:var(--c2)">YouOOO</a>, a network of free websites used by families: fast static apps on a global edge network, with no sign-up.</p>
+    <div class="projects"><a class="card reveal" data-delay="0" href="https://quran.youooo.com/" target="_blank" rel="noopener"><div class="card-in"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>quran.youooo.com</span></div><img src="img/quran.webp" alt="Screenshot of Quran Reader" width="800" height="500"></div><div class="card-body"><h3><span class="dot"></span>Quran Reader</h3><p>Full Quran reader with translations, tafsir, word-by-word meanings and synced recitation.</p><div class="card-foot"><span>quran.youooo.com</span><span class="go">Open →</span></div></div></div></a><a class="card reveal" data-delay="90" href="https://stories.youooo.com/" target="_blank" rel="noopener"><div class="card-in"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>stories.youooo.com</span></div><img src="img/stories.webp" alt="Screenshot of Quran Stories for Kids" width="800" height="500"></div><div class="card-body"><h3><span class="dot"></span>Quran Stories for Kids</h3><p>25 carefully sourced stories, read-aloud narration and an online coloring studio.</p><div class="card-foot"><span>stories.youooo.com</span><span class="go">Open →</span></div></div></div></a><a class="card reveal" data-delay="180" href="https://game.youooo.com/" target="_blank" rel="noopener"><div class="card-in"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>game.youooo.com</span></div><img src="img/games.webp" alt="Screenshot of Youooo Games" width="800" height="500"></div><div class="card-body"><h3><span class="dot"></span>Youooo Games</h3><p>Browser games including a chess engine running in a Web Worker.</p><div class="card-foot"><span>game.youooo.com</span><span class="go">Open →</span></div></div></div></a></div>
+  </section>
+
+  <section id="education" class="wrap">
+    <div class="kicker reveal">education &amp; certifications</div>
+    <h2 class="reveal">Always learning.</h2>
+    <div class="two" style="margin-top:28px">
+      <div class="list-card reveal">
+        <h3>Education</h3>
+        <div class="item"><span class="ic2">🎓</span><div><b>M.S. Information Technology (in progress)</b><span>Arizona State University · Ira A. Fulton Schools of Engineering · 2026 –</span></div></div>
+        <div class="item"><span class="ic2">☁️</span><div><b>Post-Graduate Certificate, Cloud Computing</b><span>The University of Texas at Austin · 2023 – 2024</span></div></div>
+        <div class="item"><span class="ic2">⚡</span><div><b>B.S. Electrical &amp; Electronic Engineering</b><span>University of Technology, Iraq · U.S. equivalency: B.S. EE (Scholaro)</span></div></div>
       </div>
-      <div class="stat-card">
-        <div class="stat-number stat-text">AMD</div>
-        <div class="stat-label">Memory & Platform Validation</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number stat-text">AI</div>
-        <div class="stat-label">Product, Automation & Assistant Direction</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number stat-text">ASU</div>
-        <div class="stat-label">Master’s Starts Fall 2026</div>
+      <div class="list-card reveal" data-delay="100">
+        <h3>Certifications</h3>
+        <div class="item"><span class="ic2">🅰️</span><div><b>AWS Certified Solutions Architect – Associate</b><span>Amazon Web Services · 2023</span></div></div>
+        <div class="item"><span class="ic2">☁️</span><div><b>AWS Certified Cloud Practitioner</b><span>Amazon Web Services</span></div></div>
+        <div class="item"><span class="ic2">🐧</span><div><b>Fundamentals of Red Hat Enterprise Linux</b><span>Red Hat</span></div></div>
+        <div class="item"><span class="ic2">🌐</span><div><b>Introduction to Cloud Computing</b><span>IBM</span></div></div>
       </div>
     </div>
   </section>
 
-  <!-- Network -->
-  <section id="network" class="section network-section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-kicker">Live Network</span>
-        <h2>One builder, multiple shipped products.</h2>
-        <p class="section-intro">
-          The YouOOO network is a collection of live websites I am building, improving, and deploying.
-          Each product solves a different user need while proving practical skills in frontend design,
-          SEO, APIs, audio, mobile usability, deployment, and product iteration.
-        </p>
-      </div>
-
-      <div class="network-grid">
-        <a class="network-card reveal" href="https://quran.youooo.com" target="_blank" rel="noopener">
-          <span class="network-icon">Q</span>
-          <strong>Quran YouOOO</strong>
-          <p>Quran reader with translation, tafsir, recitation, word-by-word help, mobile controls, and SEO study pages.</p>
-          <span class="visit-link">Visit quran.youooo.com</span>
-        </a>
-
-        <a class="network-card reveal reveal-delay-1" href="https://game.youooo.com" target="_blank" rel="noopener">
-          <span class="network-icon">G</span>
-          <strong>YouOOO Games</strong>
-          <p>Browser games with improved UI, candy-style mechanics, bonuses, gifts, sound, player names, and mobile play.</p>
-          <span class="visit-link">Visit game.youooo.com</span>
-        </a>
-
-        <a class="network-card reveal reveal-delay-2" href="https://stories.youooo.com" target="_blank" rel="noopener">
-          <span class="network-icon">S</span>
-          <strong>Quran Stories</strong>
-          <p>Kid-friendly bilingual story experience with Arabic and English modes, narration direction, animation, and YouOOO branding.</p>
-          <span class="visit-link">Visit stories.youooo.com</span>
-        </a>
-
-        <a class="network-card reveal" href="https://salah.youooo.com" target="_blank" rel="noopener">
-          <span class="network-icon">ص</span>
-          <strong>Salah Learning</strong>
-          <p>Multilingual kids learning site for wudu and salah with step-by-step explanations and human-style visual demonstrations.</p>
-          <span class="visit-link">Visit salah.youooo.com</span>
-        </a>
-
-        <a class="network-card reveal reveal-delay-1" href="https://comics.youooo.com" target="_blank" rel="noopener">
-          <span class="network-icon">C</span>
-          <strong>YouOOO Comics</strong>
-          <p>Bilingual comic storytelling project focused on values, characters, and child-friendly web experiences.</p>
-          <span class="visit-link">Visit comics.youooo.com</span>
-        </a>
-
-        <a class="network-card reveal reveal-delay-2" href="https://youooo.com" target="_blank" rel="noopener">
-          <span class="network-icon">Y</span>
-          <strong>YouOOO Hub</strong>
-          <p>Main network homepage connecting products, utilities, games, learning tools, and future AI assistant direction.</p>
-          <span class="visit-link">Visit youooo.com</span>
-        </a>
+  <section class="wrap">
+    <div class="contact reveal">
+      <div class="kicker">contact</div>
+      <h2>Let's talk.</h2>
+      <p class="sub" style="margin:0 auto 28px">Hardware validation, automation, cloud or AI: I'm happy to connect.</p>
+      <div class="hero-cta">
+        <a class="btn prime" href="https://www.linkedin.com/in/ahmedaldulaimi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+        <a class="btn" href="mailto:aldulaimi_ahmed@yahoo.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Email me</a>
+        <a class="btn" href="Ahmed-Aldulaimi-Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Résumé (PDF)</a>
       </div>
     </div>
   </section>
-
-  <!-- About -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-kicker">About</span>
-        <h2>Engineer by training. Builder by mindset.</h2>
-      </div>
-
-      <div class="about-grid">
-        <div class="card reveal">
-          <p>
-            My career started in electrical engineering and large-scale execution,
-            then expanded into automotive, validation, cloud systems, and AI-driven web products.
-            I enjoy solving technical problems across both hardware and software — from lab bring-up
-            and debugging to deployment and product design.
-          </p>
-          <p>
-            I am especially interested in work where deep technical execution and product thinking
-            come together. I do not just want to maintain systems — I want to help build useful,
-            scalable, valuable technology.
-          </p>
-        </div>
-
-        <div class="about-side">
-          <div class="card reveal reveal-delay-1">
-            <h3>What I Work On</h3>
-            <ul>
-              <li>Memory and platform validation</li>
-              <li>BIOS / UEFI and bring-up</li>
-              <li>Python automation and Linux workflows</li>
-            <li>AWS, infrastructure, and deployment</li>
-            <li>AI-powered web products</li>
-            <li>SEO and mobile-first product iteration</li>
-          </ul>
-          </div>
-
-          <div class="card reveal reveal-delay-2">
-            <h3>What Makes Me Different</h3>
-            <ul>
-              <li>Hardware + software crossover</li>
-              <li>Strong real-world engineering background</li>
-            <li>Product mindset, not just execution</li>
-            <li>Comfortable in ambiguity and fast iteration</li>
-            <li>English and Arabic fluency</li>
-            <li>Experience turning ideas into live websites</li>
-          </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-kicker">Experience</span>
-        <h2>Professional Journey</h2>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-item card reveal">
-          <div class="timeline-top">
-            <div>
-              <h3>Memory Validation Engineer</h3>
-              <p class="muted strong">AMD • Austin, Texas</p>
-            </div>
-            <span class="timeline-date">Current</span>
-          </div>
-          <p>
-            Working on platform and memory validation in a hands-on hardware environment,
-            including system bring-up, BIOS and firmware interaction, validation workflows,
-            debug, margining, and automation support across enterprise-class systems.
-          </p>
-        </div>
-
-        <div class="timeline-item card reveal reveal-delay-1">
-          <div class="timeline-top">
-            <div>
-              <h3>Technical Engineering / Operations Roles</h3>
-              <p class="muted strong">Texas-based engineering background</p>
-            </div>
-            <span class="timeline-date">Recent Years</span>
-          </div>
-          <p>
-            Built strong crossover experience across technical support, automotive operations,
-            system troubleshooting, and engineering execution. Strengthened practical problem solving
-            under real operational conditions.
-          </p>
-        </div>
-
-        <div class="timeline-item card reveal reveal-delay-2">
-          <div class="timeline-top">
-            <div>
-              <h3>Electrical Site Engineer</h3>
-              <p class="muted strong">Dubai Construction Company • Iraq</p>
-            </div>
-            <span class="timeline-date">Earlier Career</span>
-          </div>
-          <p>
-            Supported electrical engineering work involving installation, coordination,
-            commissioning, and execution for industrial and commercial environments.
-            This built the engineering discipline that still shapes my work today.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-kicker">Projects</span>
-        <h2>Selected build work</h2>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project-card card reveal">
-          <div class="project-top">
-            <h3>Quran Reader Platform</h3>
-            <span class="project-badge">Education</span>
-          </div>
-          <p>
-            A Quran reading website focused on accessibility for non-Arabic speakers,
-            mobile users, and learners who want translation, tafsir, recitation, and word help.
-          </p>
-          <ul>
-            <li>Quran.com API integration for pages, translations, reciters, and tafsir</li>
-            <li>Arabic and English tafsir support</li>
-            <li>Mobile word-by-word tooltip and verse deep links</li>
-            <li>SEO pages, sitemap direction, and analytics setup</li>
-          </ul>
-          <a class="project-link" href="https://quran.youooo.com" target="_blank" rel="noopener">Open Quran YouOOO</a>
-        </article>
-
-        <article class="project-card card reveal reveal-delay-1">
-          <div class="project-top">
-            <h3>YouOOO Games</h3>
-            <span class="project-badge">Game Product</span>
-          </div>
-          <p>
-            A live browser game site with candy-style gameplay improvements, sounds,
-            bonuses, gifts, player profiles, high score saving, and mobile-focused UI updates.
-          </p>
-          <ul>
-            <li>Game loop and interaction improvements</li>
-            <li>Continue/restart game-over flows</li>
-            <li>Bonus, trophy, spin-to-win, and super-power mechanics</li>
-            <li>Mobile-friendly visual polish and sound debugging</li>
-          </ul>
-          <a class="project-link" href="https://game.youooo.com" target="_blank" rel="noopener">Open YouOOO Games</a>
-        </article>
-
-        <article class="project-card card reveal reveal-delay-2">
-          <div class="project-top">
-            <h3>Kids Islamic Learning</h3>
-            <span class="project-badge">Bilingual</span>
-          </div>
-          <p>
-            Child-friendly learning products for Quran stories, salah, and wudu,
-            designed for families abroad with Arabic and English support.
-          </p>
-          <ul>
-            <li>Arabic and English story modes</li>
-            <li>Kid-friendly layouts and narration controls</li>
-            <li>Salah and wudu step-by-step learning</li>
-            <li>Human-style illustration direction and visual iteration</li>
-          </ul>
-          <a class="project-link" href="https://salah.youooo.com" target="_blank" rel="noopener">Open Salah Learning</a>
-        </article>
-
-        <article class="project-card card reveal">
-          <div class="project-top">
-            <h3>YouOOO Web Network</h3>
-            <span class="project-badge">Platform</span>
-          </div>
-          <p>
-            A connected product network across domains and subdomains, with each site
-            serving a different use case while sharing brand direction and deployment patterns.
-          </p>
-          <ul>
-            <li>GitHub Pages and custom domain deployment</li>
-            <li>Cloudflare DNS and analytics direction</li>
-            <li>Cross-linking between products</li>
-            <li>SEO cleanup and indexing preparation</li>
-          </ul>
-          <a class="project-link" href="https://youooo.com" target="_blank" rel="noopener">Open YouOOO Hub</a>
-        </article>
-
-        <article class="project-card card reveal reveal-delay-1">
-          <div class="project-top">
-            <h3>AI Assistant Direction</h3>
-            <span class="project-badge">AI Systems</span>
-          </div>
-          <p>
-            Research and planning around a personal assistant similar to Jarvis,
-            including OpenJarvis-style local AI, voice, memory, tools, and product integration.
-          </p>
-          <ul>
-            <li>Local-first assistant framework analysis</li>
-            <li>Voice, memory, schedule, and connector planning</li>
-            <li>Potential YouOOO assistant dashboard direction</li>
-            <li>Safety and permission boundary thinking</li>
-          </ul>
-          <a class="project-link" href="https://github.com/open-jarvis/OpenJarvis" target="_blank" rel="noopener">Reference OpenJarvis</a>
-        </article>
-
-        <article class="project-card card reveal reveal-delay-2">
-          <div class="project-top">
-            <h3>Cloud, Automation & Reliability</h3>
-            <span class="project-badge">Engineering</span>
-          </div>
-          <p>
-            Repeatedly focused on keeping services running, restarting after crashes,
-            improving reliability, and turning prototypes into systems that feel closer to production.
-          </p>
-          <ul>
-            <li>Service uptime thinking</li>
-            <li>Restart and deployment workflows</li>
-            <li>Real-world reliability focus</li>
-            <li>GitHub, domain, and static deployment workflows</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Education -->
-  <section id="education" class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-kicker">Education</span>
-        <h2>Academic Background</h2>
-      </div>
-
-      <div class="education-grid">
-        <div class="card reveal">
-          <h3>Master of Science in Information Technology</h3>
-          <p class="muted strong">Arizona State University</p>
-          <p class="highlight-line">Starting Fall 2026</p>
-          <p>
-            Incoming graduate student expanding deeper into modern systems,
-            cloud, technology strategy, and product-oriented engineering.
-          </p>
-        </div>
-
-        <div class="card reveal reveal-delay-1">
-          <h3>Post Graduate Program in Cloud Computing</h3>
-          <p class="muted strong">The University of Texas at Austin</p>
-          <p class="highlight-line">2023 – 2024</p>
-          <p>
-            Expanded practical skills in cloud technologies, infrastructure,
-            and modern deployment workflows.
-          </p>
-        </div>
-
-        <div class="card reveal reveal-delay-2">
-          <h3>B.S. in Electrical & Electronic Engineering</h3>
-          <p class="muted strong">University of Technology – Iraq</p>
-          <p class="highlight-line">U.S. equivalency recognized</p>
-          <p>
-            Core engineering foundation that still drives my approach to
-            systems, debugging, and technical execution.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-kicker">Skills</span>
-        <h2>Core Strengths & Certifications</h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="card reveal">
-          <h3>Technical Strengths</h3>
-          <div class="skill-tags">
-            <span>Memory Validation</span>
-            <span>Post-Silicon Validation</span>
-            <span>BIOS / UEFI</span>
-            <span>Platform Bring-up</span>
-            <span>Python</span>
-            <span>Linux</span>
-            <span>AWS</span>
-            <span>FastAPI</span>
-            <span>Cloudflare</span>
-            <span>Kubernetes</span>
-            <span>Automation</span>
-            <span>Static Sites</span>
-            <span>SEO</span>
-            <span>Mobile UI</span>
-            <span>Product Design</span>
-            <span>Electrical Engineering</span>
-          </div>
-        </div>
-
-        <div class="card reveal reveal-delay-1">
-          <h3>Certifications & Learning</h3>
-          <ul class="cert-list">
-            <li>AWS Certified Solutions Architect – Associate</li>
-            <li>AWS Cloud Practitioner</li>
-            <li>Cloud infrastructure and deployment training</li>
-            <li>Ongoing learning in AI, automation, and modern product systems</li>
-            <li>Hands-on product iteration through the YouOOO network</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="section section-contact">
-    <div class="container">
-      <div class="contact-card card reveal">
-        <span class="section-kicker">Contact</span>
-        <h2>Let’s build something valuable</h2>
-        <p>
-          I am open to conversations around validation engineering, cloud systems,
-          AI-enabled products, technical growth, and startup-minded collaboration.
-          The best current entry point into my work is the live YouOOO product network.
-        </p>
-
-        <div class="contact-actions">
-          <a href="mailto:aldulaimi_ahmed@yahoo.com" class="btn btn-primary">
-            aldulaimi_ahmed@yahoo.com
-          </a>
-          <a
-            href="https://www.linkedin.com/in/ahmedaldulaimi"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-outline"
-          >
-            LinkedIn Profile
-          </a>
-          <a
-            href="https://youooo.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-outline"
-          >
-            YouOOO Network
-          </a>
-        </div>
-
-        <div class="footer-note">
-          Austin, Texas • English & Arabic
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <script src="script.js"></script>
+</main>
+<footer><div class="wrap"><span>© 2026 Ahmed Aldulaimi</span><nav><a href="https://youooo.com/" target="_blank" rel="noopener">YouOOO</a><a href="https://www.linkedin.com/in/ahmedaldulaimi/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:aldulaimi_ahmed@yahoo.com">Email</a></nav></div></footer>
+<script src="site.js?v=1" defer></script>
 </body>
 </html>
